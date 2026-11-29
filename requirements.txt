@@ -1,0 +1,24 @@
+# ALEX Windows — Gerekli paketler
+# Kurulum:  pip install -r requirements.txt
+
+google-genai          # Gemini Live API (ses + araç çağrıları)
+pyaudio               # Mikrofon / hoparlör (gerçek zamanlı ses)
+psutil                # Sistem bilgisi (pil, CPU, RAM, disk)
+Pillow                # Görüntü işleme (ekran + webcam analizi)
+requests              # Hava durumu, YouTube API, YouTube arama
+mss                   # Ekran görüntüsü yakalama (analyze_screen)
+opencv-python         # Webcam canlı akışı (toggle_webcam)
+pyperclip             # Pano kopyalama (WhatsApp otomasyonu)
+pyautogui             # WhatsApp Web otomatik gönderim (Enter)
+
+# Python 3.12 kullan (pyaudio'nun Python 3.14 icin hazir paketi yok)
+pycaw                 # Windows ses seviyesi / medya oturumlari
+comtypes              # pycaw icin Windows COM
+pygetwindow           # Pencere bulma (Telegram/WhatsApp)
+selenium              # Telegram Web yedek yolu
+webdriver-manager     # Selenium ChromeDriver
+pytesseract           # Ekrandan yazi okuma (OCR dogrulama)
+python-dotenv
+telethon>=1.34
+gTTS                   # Sesli cevap (metni sese cevirme)
+imageio-ffmpeg         # Sesli notu ogg/opus yapmak icin tasinabilir ffmpeg

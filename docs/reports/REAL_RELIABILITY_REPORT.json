@@ -1,0 +1,559 @@
+{
+  "timestamp": 1788263310,
+  "baseline": "40/40 pass before reliability fixes",
+  "window_control": {
+    "status": "PASS",
+    "evidence": {
+      "requested_action": "close",
+      "window_handle": 3672302,
+      "pid": 13520,
+      "resolved_window_title": "ALEX_WINDOW_E2E_1788263310",
+      "focus_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Brought to foreground",
+        "error": "",
+        "evidence": {
+          "hwnd": 3672302,
+          "requested_action": "focus",
+          "window_handle": 3672302,
+          "resolved_window_title": "ALEX_WINDOW_E2E_1788263310",
+          "process_name": "python.exe",
+          "pid": 13520
+        },
+        "retry_count": 0
+      },
+      "minimize_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "ShowWindow executed",
+        "error": "",
+        "evidence": {
+          "hwnd": 3672302,
+          "cmd": 6,
+          "requested_action": "minimize",
+          "window_handle": 3672302,
+          "resolved_window_title": "ALEX_WINDOW_E2E_1788263310",
+          "process_name": "python.exe",
+          "pid": 13520
+        },
+        "retry_count": 0
+      },
+      "restore_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "ShowWindow executed",
+        "error": "",
+        "evidence": {
+          "hwnd": 3672302,
+          "cmd": 9,
+          "requested_action": "restore",
+          "window_handle": 3672302,
+          "resolved_window_title": "ALEX_WINDOW_E2E_1788263310",
+          "process_name": "python.exe",
+          "pid": 13520
+        },
+        "retry_count": 0
+      },
+      "window_gone_after_close": true,
+      "close_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Window closed",
+        "error": "",
+        "evidence": {
+          "hwnd": 3672302,
+          "close_posted": true,
+          "window_gone": true,
+          "requested_action": "close",
+          "window_handle": 3672302,
+          "resolved_window_title": "ALEX_WINDOW_E2E_1788263310",
+          "process_name": "python.exe",
+          "pid": 13520
+        },
+        "retry_count": 0
+      },
+      "verified": true
+    }
+  },
+  "volume": {
+    "status": "PASS",
+    "evidence": {
+      "previous_volume": 14,
+      "test_volume": 11,
+      "restored_volume": 14,
+      "previous_muted": false,
+      "restored_muted": false,
+      "verified_change": true,
+      "verified_restore": true,
+      "set_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Volume set",
+        "error": "",
+        "evidence": {
+          "previous": {
+            "volume": 14,
+            "muted": false
+          },
+          "requested": 11,
+          "new": {
+            "volume": 11,
+            "muted": false
+          }
+        },
+        "retry_count": 0
+      },
+      "restore_set_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Volume set",
+        "error": "",
+        "evidence": {
+          "previous": {
+            "volume": 11,
+            "muted": false
+          },
+          "requested": 14,
+          "new": {
+            "volume": 14,
+            "muted": false
+          }
+        },
+        "retry_count": 0
+      },
+      "restore_mute_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Unmuted",
+        "error": "",
+        "evidence": {
+          "previous": {
+            "volume": 14,
+            "muted": false
+          },
+          "new": {
+            "volume": 14,
+            "muted": false
+          }
+        },
+        "retry_count": 0
+      }
+    }
+  },
+  "research": {
+    "status": "PASS",
+    "evidence": {
+      "tool_outcome": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Research completed",
+        "error": "",
+        "evidence": {
+          "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "profile": {
+            "profile_id": "Profile 4",
+            "directory_name": "Profile 4",
+            "display_name": "Salaman",
+            "account_email": "research@example.com",
+            "is_running": true
+          },
+          "browser_launch": {
+            "success": true,
+            "verified": true,
+            "confidence": "HIGH",
+            "result": "Chrome search launched",
+            "error": "",
+            "evidence": {
+              "profile_id": "Profile 4",
+              "url": "https://www.google.com/search?q=OpenAI+hakkında",
+              "launched": true
+            },
+            "retry_count": 0
+          },
+          "query": "OpenAI hakkında",
+          "search_provider": "duckduckgo_html",
+          "sources_discovered": [
+            {
+              "title": "Hakkında - OpenAI",
+              "url": "https://openai.com/tr-TR/about/",
+              "provider": "duckduckgo_html",
+              "rank": 1
+            },
+            {
+              "title": "About - OpenAI",
+              "url": "https://openai.com/about/",
+              "provider": "duckduckgo_html",
+              "rank": 2
+            },
+            {
+              "title": "OpenAI - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/OpenAI",
+              "provider": "duckduckgo_html",
+              "rank": 3
+            },
+            {
+              "title": "OpenAI - Vikipedi",
+              "url": "https://tr.wikipedia.org/wiki/OpenAI",
+              "provider": "duckduckgo_html",
+              "rank": 4
+            },
+            {
+              "title": "ChatGPT - Vikipedi",
+              "url": "https://tr.wikipedia.org/wiki/ChatGPT",
+              "provider": "duckduckgo_html",
+              "rank": 5
+            },
+            {
+              "title": "OpenAI Nedir? Kimindir? - Midas",
+              "url": "https://www.getmidas.com/blog/openai-nedir/",
+              "provider": "duckduckgo_html",
+              "rank": 6
+            },
+            {
+              "title": "OpenAI Foundation",
+              "url": "https://openaifoundation.org/tr-TR",
+              "provider": "duckduckgo_html",
+              "rank": 7
+            },
+            {
+              "title": "OpenAI nedir? OpenAI hakkında bilinenler - TechInside",
+              "url": "https://www.techinside.com/openai-nedir-openai-hakkinda-bilinenler/",
+              "provider": "duckduckgo_html",
+              "rank": 8
+            }
+          ],
+          "sources_attempted": [
+            "https://openai.com/tr-TR/about/",
+            "https://openai.com/about/",
+            "https://en.wikipedia.org/wiki/OpenAI",
+            "https://tr.wikipedia.org/wiki/OpenAI",
+            "https://tr.wikipedia.org/wiki/ChatGPT",
+            "https://www.getmidas.com/blog/openai-nedir/",
+            "https://openaifoundation.org/tr-TR",
+            "https://www.techinside.com/openai-nedir-openai-hakkinda-bilinenler/"
+          ],
+          "sources_successful": [
+            {
+              "title": "Hakkında | OpenAI",
+              "url": "https://openai.com/tr-TR/about/"
+            },
+            {
+              "title": "About | OpenAI",
+              "url": "https://openai.com/about/"
+            },
+            {
+              "title": "OpenAI - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/OpenAI"
+            },
+            {
+              "title": "OpenAI - Vikipedi",
+              "url": "https://tr.wikipedia.org/wiki/OpenAI"
+            },
+            {
+              "title": "ChatGPT - Vikipedi",
+              "url": "https://tr.wikipedia.org/wiki/ChatGPT"
+            },
+            {
+              "title": "OpenAI Nedir? Kimindir? - Midas",
+              "url": "https://www.getmidas.com/blog/openai-nedir/"
+            },
+            {
+              "title": "OpenAI Foundation",
+              "url": "https://openaifoundation.org/tr-TR"
+            },
+            {
+              "title": "OpenAI nedir? OpenAI hakkında bilinenler - Techinside",
+              "url": "https://www.techinside.com/openai-nedir-openai-hakkinda-bilinenler/"
+            }
+          ],
+          "elapsed_seconds": 19.83,
+          "summary": "Şirket\n\nOpenAI bir yapay zeka araştırma ve dağıtım şirketidir. Misyonumuz, genel yapay zekanın tüm insanlığa fayda sağlamasını güvence altına almaktır.\n\nİnsanlardan genel anlamda daha zeki olan yapay zeka sistemlerine yapay genel zeka adı veriliyor ve misyonumuz bunun tüm insanlığa faydalı olmasını sağlamak.\n\nIllustration: Justin Jay Wang × DALL·E\n\nGüvenli ve faydalı yapay zeka geliştirebilmek için, farklı disiplinlerden gelen ve farklı mesleki deneyimlere sahip insanlara ihtiyacımız var.\n\nGüvenlik\n\nŞirket\n\nYayın\n\nAraştırma\n\nOpenAI, kâr amacı gütmeyen OpenAI Foundation ile kâr amaçlı OpenAI Group&#x27;tan oluşur. Foundation, kamu yararına faaliyet gösteren bir kuruluş statüsündeki Grubu yönetir. OpenAI&#x27;ın misyonu, her iki kuruluşun birleşik etkisiyle ilerlemektedir.\n\nCompany\n\nOpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.\n\nOur mission is to ensure that artificial general intelligence—AI systems that are generally smarter than humans—benefits all of humanity.\n\nIllustration: Justin Jay Wang × DALL·E\n\nDeveloping safe and beneficial AI requires people from a wide range of disciplines and backgrounds.\n\nSecurity\n\nCompany\n\nPublication\n\nResearch\n\nOpenAI consists of the nonprofit OpenAI Foundation and the for-profit OpenAI Group. The Foundation governs the Group, which operates as a public benefit corporation. The OpenAI mission advances through the combined impact of both organizations.\n\nOp",
+          "status": "PASS"
+        },
+        "retry_count": 0
+      },
+      "chrome_before": 23,
+      "chrome_after": 23,
+      "edge_before": 20,
+      "edge_after": 20,
+      "edge_not_newly_launched": true,
+      "selected_profile": "Profile 4",
+      "preferred_research_profile": "Profile 4",
+      "profile_match": true,
+      "sources_discovered": 8,
+      "sources_successful": 8,
+      "summary_present": true
+    }
+  },
+  "vscode_open_exact_file": {
+    "status": "PASS",
+    "evidence": {
+      "save_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "File written successfully",
+        "error": "",
+        "evidence": {
+          "requested_location": "desktop",
+          "resolved_directory": "C:\\Users\\User\\OneDrive\\Desktop",
+          "absolute_path": "C:\\Users\\User\\OneDrive\\Desktop\\ALEX_VSCODE_OPEN_TEST_1788263333.py",
+          "exists": true,
+          "content_match": true,
+          "verified": true
+        },
+        "retry_count": 0
+      },
+      "open_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Dosya VS Code'da açıldı.",
+        "error": "",
+        "evidence": {
+          "requested_file": "",
+          "resolved_absolute_path": "C:\\Users\\User\\OneDrive\\Desktop\\ALEX_VSCODE_OPEN_TEST_1788263333.py",
+          "resolution_source": "memory_last_saved_file",
+          "exists": true,
+          "editor": "vscode",
+          "open_command": [
+            "C:\\Users\\User\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code.CMD",
+            "--goto",
+            "C:\\Users\\User\\OneDrive\\Desktop\\ALEX_VSCODE_OPEN_TEST_1788263333.py:1"
+          ],
+          "pid": 24836,
+          "file_argument_supplied": true
+        },
+        "retry_count": 0
+      },
+      "requested_file": "<empty path, use recent context>",
+      "resolved_absolute_path": "C:\\Users\\User\\OneDrive\\Desktop\\ALEX_VSCODE_OPEN_TEST_1788263333.py",
+      "file_exists": true,
+      "file_argument_forwarded": true,
+      "cleanup": "removed"
+    }
+  },
+  "telegram": {
+    "status": "READY_FOR_USER_LIVE_TEST",
+    "evidence": {
+      "save_contact_result": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "ALEX_TG_READY_1788263333 zaten kayıtlıydı, bilgi güncellendi.",
+        "error": "",
+        "evidence": {
+          "platform": "telegram",
+          "display_name": "ALEX_TG_READY_1788263333",
+          "username": "@example",
+          "phone": "+900000000000",
+          "contact": {
+            "name": "ALEX_TG_READY_1788263333",
+            "aliases": [
+              "phonealias",
+              "test"
+            ],
+            "platform": "telegram",
+            "phone": "+900000000000",
+            "username": "example",
+            "id": "",
+            "last_used": 1788263333,
+            "verified_identity": true,
+            "metadata": {
+              "source": "save_telegram_contact"
+            }
+          },
+          "created": false,
+          "verify_search_count": 1
+        },
+        "retry_count": 0
+      },
+      "username_normalized_expected": "example",
+      "find_result": {
+        "success": true,
+        "verified": false,
+        "confidence": "MEDIUM",
+        "result": "Telegram sohbet açma komutu çalıştı ancak pencere/sohbet doğrulaması yapılamadı.",
+        "error": "",
+        "evidence": {
+          "recipient_name": "ALEX_TG_READY_1788263333",
+          "username": "@example",
+          "window_verified": false,
+          "window_title": "",
+          "chat_open_verified": false,
+          "contact_source": "direct_username",
+          "open_info": "tg_scheme",
+          "chat_open_info": "tg_resolve",
+          "chat_url": "tg://resolve?domain=example"
+        },
+        "retry_count": 0
+      },
+      "send_pipeline_draft_result": {
+        "success": true,
+        "verified": false,
+        "confidence": "MEDIUM",
+        "result": "Telegram taslak modu: sohbet açıldı ancak pencere doğrulanamadı.",
+        "error": "",
+        "evidence": {
+          "platform": "telegram",
+          "recipient_name": "ALEX_TG_READY_1788263333",
+          "username": "@example",
+          "send_now": false,
+          "operation_id": "e699ea10c4dcc436",
+          "duplicate_prevented": false,
+          "trace": {
+            "open_app": {
+              "status": "PASS",
+              "info": "tg_scheme"
+            },
+            "app_open_verified": {
+              "status": "UNVERIFIED",
+              "info": ""
+            },
+            "find_contact": {
+              "status": "PASS",
+              "info": "source=direct_username"
+            },
+            "contact_verified": {
+              "status": "PASS",
+              "info": "example"
+            },
+            "open_chat": {
+              "status": "PASS",
+              "info": "tg_resolve"
+            },
+            "window_found_after_open": {
+              "status": "UNVERIFIED",
+              "info": ""
+            },
+            "focus_window": {
+              "status": "BLOCKED",
+              "info": "focus_failed"
+            },
+            "draft_prepared": {
+              "status": "UNVERIFIED",
+              "info": "could_not_focus_window"
+            }
+          },
+          "open_info": "tg_scheme",
+          "window_title": "",
+          "chat_url": "tg://resolve?domain=example"
+        },
+        "retry_count": 0
+      },
+      "duplicate_guard_second_attempt": {
+        "success": false,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Duplicate protection devrede: işlem tekrar çalıştırılmadı.",
+        "error": "Aynı Telegram işlemi kısa süre içinde tekrarlandığı için duplicate gönderim engellendi.",
+        "evidence": {
+          "platform": "telegram",
+          "recipient_name": "ALEX_TG_READY_1788263333",
+          "username": "@example",
+          "send_now": false,
+          "operation_id": "3cba6000d87b0e83",
+          "duplicate_prevented": true,
+          "trace": {}
+        },
+        "retry_count": 0
+      },
+      "live_send": "not_executed_without_explicit_user_safe_recipient",
+      "limitation": "Telegram-account contact creation in Telegram UI/API is not implemented; Alex contact memory is used safely."
+    }
+  },
+  "whatsapp": {
+    "status": "READY_FOR_USER_LIVE_TEST",
+    "evidence": {
+      "contact_resolution": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "WhatsApp'ta +905551112233 sohbeti açıldı.",
+        "error": "",
+        "evidence": {
+          "recipient_name": "",
+          "phone_number": "+905551112233",
+          "app_target": "auto",
+          "contact_source": "",
+          "window_verified": true,
+          "window_title": "WhatsApp",
+          "launch_url": "whatsapp://send?phone=905551112233",
+          "launch_mode": "desktop",
+          "launch_info": "startfile"
+        },
+        "retry_count": 0
+      },
+      "draft_pipeline": {
+        "success": true,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "WhatsApp'ta +905551112233 için taslak mesaj açıldı.",
+        "error": "",
+        "evidence": {
+          "platform": "whatsapp",
+          "recipient_name": "",
+          "phone_number": "+905551112233",
+          "send_now": false,
+          "app_target": "auto",
+          "operation_id": "b3d8acf9bd8deb82",
+          "duplicate_prevented": false,
+          "contact_source": "",
+          "window_verified": true,
+          "launch_url": "whatsapp://send?phone=905551112233&text=Alex%20whatsapp%20readiness%20draft",
+          "launch_mode": "desktop",
+          "launch_info": "startfile",
+          "window_title": "WhatsApp"
+        },
+        "retry_count": 0
+      },
+      "duplicate_guard_second_attempt": {
+        "success": false,
+        "verified": true,
+        "confidence": "HIGH",
+        "result": "Duplicate protection devrede: işlem tekrar çalıştırılmadı.",
+        "error": "Aynı WhatsApp işlemi kısa süre içinde tekrarlandığı için duplicate gönderim engellendi.",
+        "evidence": {
+          "platform": "whatsapp",
+          "recipient_name": "",
+          "phone_number": "+905551112233",
+          "send_now": false,
+          "app_target": "auto",
+          "operation_id": "d35837679912c2b6",
+          "duplicate_prevented": true,
+          "contact_source": "",
+          "window_verified": false
+        },
+        "retry_count": 0
+      },
+      "live_send": "not_executed_without_explicit_user_safe_recipient"
+    }
+  },
+  "media": {
+    "status": "BLOCKED",
+    "evidence": {
+      "pause_result": {
+        "success": false,
+        "verified": false,
+        "confidence": "LOW",
+        "result": "BLOCKED",
+        "error": "No active media session detected.",
+        "evidence": {
+          "requested_action": "pause",
+          "active_media_sessions": []
+        },
+        "retry_count": 0
+      },
+      "note": "Only active-session-safe control attempted."
+    }
+  }
+}
